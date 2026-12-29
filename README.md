@@ -391,6 +391,7 @@ Every public repo I've ever sent a merged PR to shows up here automatically — 
 <!-- PR-LIST:START -->
 | Repository | Merged Pull Requests |
 |---|---|
+| [`SumanKarmakar467/GYM`](https://github.com/SumanKarmakar467/GYM) | [![Merged PRs](https://img.shields.io/github/issues-search?query=repo%3ASumanKarmakar467%2FGYM%20is%3Apr%20is%3Amerged%20author%3ASumanKarmakar467&label=Merged%20PRs&color=6C5CE7&style=for-the-badge&logo=github)](https://github.com/SumanKarmakar467/GYM/pulls?q=is%3Apr+is%3Amerged+author%3ASumanKarmakar467) |
 | [`is-a-dev/register`](https://github.com/is-a-dev/register) | [![Merged PRs](https://img.shields.io/github/issues-search?query=repo%3Ais-a-dev%2Fregister%20is%3Apr%20is%3Amerged%20author%3ASumanKarmakar467&label=Merged%20PRs&color=6C5CE7&style=for-the-badge&logo=github)](https://github.com/is-a-dev/register/pulls?q=is%3Apr+is%3Amerged+author%3ASumanKarmakar467) |
 <!-- PR-LIST:END -->
 
